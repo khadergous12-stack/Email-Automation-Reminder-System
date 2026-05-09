@@ -313,22 +313,6 @@ After building this project, you will understand:
 
 ---
 
-## 🎤 Interview Preparation
-
-**Q: Explain your project.**
-> I built a complete Email Automation & Reminder System in Python. It reads contact and campaign data from CSV files, personalizes email templates using Jinja2 and Markdown, schedules reminders with one-off and recurring RRULE patterns, sends emails through SMTP with Gmail, and tracks all delivery statuses in a SQLite database. There's a Streamlit dashboard for real-time monitoring, and a dry-run mode for safe testing without real sends.
-
-**Q: What problem does it solve?**
-> Manual follow-ups, missed reminders, and repetitive email tasks. It automates everything from scheduling to delivery to reporting.
-
-**Q: What is RRULE and why did you use it?**
-> RRULE is an RFC 5545 standard for recurring calendar events. I used `dateutil.rrule` to support patterns like "every Monday" or "daily at 9 AM" without hardcoding logic.
-
-**Q: How did you handle security?**
-> Credentials go in `.env` which is gitignored. I also implemented an unsubscribe flag, domain allowlisting in dev mode, and dry-run by default.
-
----
-
 ## 📌 GitHub Repository Info
 
 - **Repo Name:** `email-automation-reminder-system`
