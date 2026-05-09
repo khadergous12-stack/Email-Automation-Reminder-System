@@ -1,0 +1,4 @@
+id,name,template_id,sender_name,sender_email,created_at
+camp001,Python Bootcamp Reminders,tmpl001,Coach Ravi,coach@pythonbootcamp.com,2025-08-01 00:00:00
+camp002,Student Notifications,tmpl002,Admin Team,admin@learnhub.com,2025-08-01 00:00:00
+camp003,Finance Alerts,tmpl003,Finance Team,finance@company.com,2025-08-01 00:00:00

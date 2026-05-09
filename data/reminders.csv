@@ -1,0 +1,9 @@
+id,title,contact_id,campaign_id,start_at_utc,rrule,active
+r001,Python Class Tonight,c001,camp001,2025-08-01 13:30:00,,1
+r002,Assignment Deadline,c002,camp002,2025-08-02 08:00:00,,1
+r003,Weekly Team Standup,c003,camp001,2025-08-01 04:00:00,FREQ=WEEKLY;BYDAY=MO,1
+r004,Payment Due Reminder,c004,camp003,2025-08-03 09:00:00,,1
+r005,Webinar Reminder,c005,camp002,2025-08-01 14:00:00,,1
+r006,Daily Report Reminder,c006,camp003,2025-08-01 03:30:00,FREQ=DAILY;BYHOUR=9;BYMINUTE=0,1
+r007,Interview Follow-up,c007,camp001,2025-08-04 06:00:00,,1
+r008,Onboarding Welcome,c008,camp002,2025-08-01 05:00:00,,1

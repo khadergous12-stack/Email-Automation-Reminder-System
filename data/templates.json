@@ -1,0 +1,20 @@
+[
+  {
+    "id": "tmpl001",
+    "name": "Class Reminder",
+    "subject": "Reminder: {{name}}, your Python session starts at 7 PM tonight!",
+    "body_md": "Hi {{name}},\n\nThis is a friendly reminder that your **Python Bootcamp session** starts at **7 PM IST** today.\n\nPlease:\n- Join 5 minutes early\n- Keep your notes ready\n- Check your internet connection\n\nSession Topic: **{{reminder_title}}**\n\nSee you online!\n\n— Coach Ravi\n\n*Python Bootcamp Team*"
+  },
+  {
+    "id": "tmpl002",
+    "name": "Assignment Deadline",
+    "subject": "Action Required: {{name}}, your assignment deadline is approaching",
+    "body_md": "Dear {{name}},\n\nThis is a reminder that your assignment deadline is coming up soon.\n\n**Reminder:** {{reminder_title}}\n\nPlease ensure you submit your work on time to avoid any late penalties.\n\nIf you have any questions, please reach out to us immediately.\n\nBest regards,\n\n*Admin Team, LearnHub*"
+  },
+  {
+    "id": "tmpl003",
+    "name": "Payment Reminder",
+    "subject": "Payment Reminder: {{name}}, your invoice is due soon",
+    "body_md": "Dear {{name}},\n\nThis is an automated reminder regarding your upcoming payment.\n\n**Notice:** {{reminder_title}}\n\nPlease ensure your payment is processed to avoid any service interruptions.\n\nFor queries, contact finance@company.com.\n\nThank you,\n\n*Finance Team*"
+  }
+]

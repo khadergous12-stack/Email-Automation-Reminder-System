@@ -1,0 +1,11 @@
+id,name,email,timezone,unsubscribed
+c001,Arjun Sharma,arjun.sharma@example.com,Asia/Kolkata,0
+c002,Priya Patel,priya.patel@example.com,Asia/Kolkata,0
+c003,Rahul Verma,rahul.verma@example.com,Asia/Kolkata,0
+c004,Sneha Gupta,sneha.gupta@example.com,Asia/Kolkata,0
+c005,Kiran Mehta,kiran.mehta@example.com,Asia/Kolkata,0
+c006,Anjali Singh,anjali.singh@example.com,Asia/Kolkata,0
+c007,Deepak Kumar,deepak.kumar@example.com,Asia/Kolkata,0
+c008,Pooja Nair,pooja.nair@example.com,Asia/Kolkata,0
+c009,Vikram Rao,vikram.rao@example.com,Asia/Mumbai,0
+c010,Meera Joshi,meera.joshi@example.com,Asia/Kolkata,1
